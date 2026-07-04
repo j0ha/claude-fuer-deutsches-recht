@@ -1,6 +1,6 @@
 # Skills-Index: Detailseiten pro Plugin
 
-Eine Detailseite pro Plugin mit allen Skills, Beschreibungen und Einzel-Downloads. Stand: `v423.0.0`.
+Eine Detailseite pro Plugin mit allen Skills, Beschreibungen und Einzel-Downloads. Stand: `v424.0.0`.
 
 Die Aufteilung verhindert, dass GitHubs Markdown-Renderer bei 2600+ Tabellenzeilen abstürzt oder die Seite endlos neu lädt.
 
@@ -132,6 +132,7 @@ Die Aufteilung verhindert, dass GitHubs Markdown-Renderer bei 2600+ Tabellenzeil
 - [ki-governance](./ki-governance.md) (59 Skills)
 - [ki-richtlinie-kanzleien](./ki-richtlinie-kanzleien.md) (59 Skills)
 - [ki-vo-ai-act-pruefer](./ki-vo-ai-act-pruefer.md) (122 Skills)
+- [kirchenrecht-erzbistum-hamburg](./kirchenrecht-erzbistum-hamburg.md) (15 Skills)
 - [kommunalrecht-laender](./kommunalrecht-laender.md) (176 Skills)
 - [krankenhausrecht](./krankenhausrecht.md) (68 Skills)
 - [krankenkassenrecht-krankenversicherung](./krankenkassenrecht-krankenversicherung.md) (160 Skills)

@@ -1,15 +1,15 @@
 # Skill-Gesamtübersicht
 
-Automatisch generierte Gesamtübersicht aller **26154 Skills** in **233 Plugins**.
+Automatisch generierte Gesamtübersicht aller **26169 Skills** in **234 Plugins**.
 
-Stand: `v423.0.0`.
+Stand: `v424.0.0`.
 
 ## Alle Skills auf einmal herunterladen
 
 | Paket | Inhalt | Download |
 | --- | --- | --- |
-| **Alle Skills als Markdown** | Reine `SKILL.md`-Dateien aller 233 Plugins plus Werkstatt- und Schnellstart-Prompts — als echte Datei-Downloads | [`alle-skills-markdown.zip`](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/latest/download/alle-skills-markdown.zip) |
-| **Alle Plugins (installierbar)** | Alle 233 Plugin-ZIPs in einem Archiv für kompatible Plugin-Oberflächen | [`alle-plugins-megazip.zip`](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/latest/download/alle-plugins-megazip.zip) |
+| **Alle Skills als Markdown** | Reine `SKILL.md`-Dateien aller 234 Plugins plus Werkstatt- und Schnellstart-Prompts — als echte Datei-Downloads | [`alle-skills-markdown.zip`](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/latest/download/alle-skills-markdown.zip) |
+| **Alle Plugins (installierbar)** | Alle 234 Plugin-ZIPs in einem Archiv für kompatible Plugin-Oberflächen | [`alle-plugins-megazip.zip`](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/latest/download/alle-plugins-megazip.zip) |
 | **Komplettpaket (alles)** | Plugins + Skill-Markdowns + Testakten + Übersichten | [`alles-komplettpaket.zip`](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/latest/download/alles-komplettpaket.zip) |
 
 Das Markdown-Paket reicht, wenn man die vollständigen Skills in einem beliebigen Chat-System nutzen will. Werkstatt- und Schnellstart-Prompts liegen pro Plugin direkt als Markdown-Datei zum Download (oben in jeder Plugin-Detailseite und in jeder Plugin-README). Das Plugin-Paket ist für kompatible Plugin-Oberflächen. Das Komplettpaket enthält zusätzlich Testakten und alle Repo-Übersichten.
@@ -36,7 +36,7 @@ So bekommt man die komplette Sammlung als installierbares ZIP:
 
 **Wichtig:** Wenn irgendwo im Repo ein neuer Skill angelegt wird (also ein neuer Ordner `<plugin>/skills/<skill>/SKILL.md`), erscheint er beim nächsten Lauf von `scripts/generate-skills-md.py` automatisch -- sowohl in dieser Liste als auch auf der jeweiligen Plugin-Detailseite. Es kann also nichts fehlen.
 
-Die Detailseiten liegen unter [`skills-index/`](skills-index/) -- eine eigene `.md`-Datei pro Plugin. So bleibt diese Hauptseite klein und lädt schnell, statt mit 26154 Tabellenzeilen den Browser-Renderer von GitHub zu überfordern.
+Die Detailseiten liegen unter [`skills-index/`](skills-index/) -- eine eigene `.md`-Datei pro Plugin. So bleibt diese Hauptseite klein und lädt schnell, statt mit 26169 Tabellenzeilen den Browser-Renderer von GitHub zu überfordern.
 
 ## Alle Plugins
 
@@ -168,6 +168,7 @@ Pro Plugin: Klick auf den Namen öffnet die Detailseite mit allen Skills, Beschr
 | **ki-governance** | 59 | [Skills ansehen](skills-index/ki-governance.md) | <a href="https://raw.githubusercontent.com/Klotzkette/claude-fuer-deutsches-recht/main/ki-governance/ki-governance-werkstatt.md" download><code>Werkstatt</code></a> | <a href="https://raw.githubusercontent.com/Klotzkette/claude-fuer-deutsches-recht/main/ki-governance/ki-governance-schnellstart.md" download><code>Schnellstart</code></a> | [Plugin](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/latest/download/ki-governance.zip) |
 | **ki-richtlinie-kanzleien** | 59 | [Skills ansehen](skills-index/ki-richtlinie-kanzleien.md) | <a href="https://raw.githubusercontent.com/Klotzkette/claude-fuer-deutsches-recht/main/ki-richtlinie-kanzleien/ki-richtlinie-kanzleien-werkstatt.md" download><code>Werkstatt</code></a> | <a href="https://raw.githubusercontent.com/Klotzkette/claude-fuer-deutsches-recht/main/ki-richtlinie-kanzleien/ki-richtlinie-kanzleien-schnellstart.md" download><code>Schnellstart</code></a> | [Plugin](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/latest/download/ki-richtlinie-kanzleien.zip) |
 | **ki-vo-ai-act-pruefer** | 122 | [Skills ansehen](skills-index/ki-vo-ai-act-pruefer.md) | <a href="https://raw.githubusercontent.com/Klotzkette/claude-fuer-deutsches-recht/main/ki-vo-ai-act-pruefer/ki-vo-ai-act-pruefer-werkstatt.md" download><code>Werkstatt</code></a> | <a href="https://raw.githubusercontent.com/Klotzkette/claude-fuer-deutsches-recht/main/ki-vo-ai-act-pruefer/ki-vo-ai-act-pruefer-schnellstart.md" download><code>Schnellstart</code></a> | [Plugin](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/latest/download/ki-vo-ai-act-pruefer.zip) |
+| **kirchenrecht-erzbistum-hamburg** | 15 | [Skills ansehen](skills-index/kirchenrecht-erzbistum-hamburg.md) | <a href="https://raw.githubusercontent.com/Klotzkette/claude-fuer-deutsches-recht/main/kirchenrecht-erzbistum-hamburg/kirchenrecht-erzbistum-hamburg-werkstatt.md" download><code>Werkstatt</code></a> | <a href="https://raw.githubusercontent.com/Klotzkette/claude-fuer-deutsches-recht/main/kirchenrecht-erzbistum-hamburg/kirchenrecht-erzbistum-hamburg-schnellstart.md" download><code>Schnellstart</code></a> | [Plugin](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/latest/download/kirchenrecht-erzbistum-hamburg.zip) |
 | **kommunalrecht-laender** | 176 | [Skills ansehen](skills-index/kommunalrecht-laender.md) | <a href="https://raw.githubusercontent.com/Klotzkette/claude-fuer-deutsches-recht/main/kommunalrecht-laender/kommunalrecht-laender-werkstatt.md" download><code>Werkstatt</code></a> | <a href="https://raw.githubusercontent.com/Klotzkette/claude-fuer-deutsches-recht/main/kommunalrecht-laender/kommunalrecht-laender-schnellstart.md" download><code>Schnellstart</code></a> | [Plugin](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/latest/download/kommunalrecht-laender.zip) |
 | **krankenhausrecht** | 68 | [Skills ansehen](skills-index/krankenhausrecht.md) | <a href="https://raw.githubusercontent.com/Klotzkette/claude-fuer-deutsches-recht/main/krankenhausrecht/krankenhausrecht-werkstatt.md" download><code>Werkstatt</code></a> | <a href="https://raw.githubusercontent.com/Klotzkette/claude-fuer-deutsches-recht/main/krankenhausrecht/krankenhausrecht-schnellstart.md" download><code>Schnellstart</code></a> | [Plugin](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/latest/download/krankenhausrecht.zip) |
 | **krankenkassenrecht-krankenversicherung** | 160 | [Skills ansehen](skills-index/krankenkassenrecht-krankenversicherung.md) | <a href="https://raw.githubusercontent.com/Klotzkette/claude-fuer-deutsches-recht/main/krankenkassenrecht-krankenversicherung/krankenkassenrecht-krankenversicherung-werkstatt.md" download><code>Werkstatt</code></a> | <a href="https://raw.githubusercontent.com/Klotzkette/claude-fuer-deutsches-recht/main/krankenkassenrecht-krankenversicherung/krankenkassenrecht-krankenversicherung-schnellstart.md" download><code>Schnellstart</code></a> | [Plugin](https://github.com/Klotzkette/claude-fuer-deutsches-recht/releases/latest/download/krankenkassenrecht-krankenversicherung.zip) |

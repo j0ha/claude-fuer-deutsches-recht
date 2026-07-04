@@ -1,3 +1,12 @@
+# v424.0.0 — Neues Plugin kirchenrecht-erzbistum-hamburg: Kirchliches Recht für Pfarreien und Gremien
+
+- Neues Plugin `kirchenrecht-erzbistum-hamburg`: Das kirchliche Recht des Erzbistums Hamburg als Arbeitswerkzeug für Kirchengemeinden, Gremien und Verwaltung. Besonderheit: Über 140 Rechtsgrundlagen (KVVG, VwOBG, StatPG, GTWahlG, RahO-VIR mit beiden Durchführungsdekreten, HPZG, DiSO, TreugutO, Anlagerichtlinien, MAVO, GrO, KODA-Ordnungen, KAGO, KDG mit Nebenordnungen, Präventions- und Interventionsordnungen, Archiv- und Schriftgutrecht, Staatskirchenverträge, Schulwesen, Caritas, Bau-Vertragsmuster des Erzbistums) liegen als Volltexte unter `references/` bei — die Skills arbeiten ohne Internet-Recherche ausschließlich mit den mitgelieferten Texten; maßgeblich bleibt das Kirchliche Amtsblatt.
+- 15 Skills der ersten Iteration in zwei Clustern: Gremien-Kern (Kaltstart-Triage mit Rollenwahl Ehrenamt/Verwaltung/Jurist, Rechtsquellen-Überblick, KV-Sitzung/Beschluss/Protokoll, Genehmigungscheck § 50 KVVG mit Antragsentwurf an das Generalvikariat, Fachausschuss-Zuständigkeiten, Kirchenvorstandswahl- und Gemeindeteam-Wahl-Fristenplan, Pastoralgremien nach StatPG, Vertretung/Unterschrift/Dienstsiegel, Treugut/Kollekten/Spenden, Haushalt/Finanzen/Anlagerichtlinie) sowie Bau & VIR (Bauausschuss-Projektfahrplan von der Idee bis zur Abnahme, VIR-Unterscheidungsverfahren Primär-/Sekundärimmobilien, Planer- und Bauverträge aus den Mustern des Erzbistums mit Stufenbeauftragung, Abnahme und Mängeldokumentation).
+- Quellenregister `references/QUELLEN.md` mit amtlichen Titeln aller beiliegenden Texte; zwei defekte PDF-Konvertierungen (Rendant-Rundschreiben, Corona-Hinweise für Vereine und Stiftungen) als bekannte Lücken dokumentiert.
+- Marketplace um den Eintrag ergänzt (234 Plugins), repo-weiter Versions-Bump auf v424.0.0; SKILLS.md, ASSET_INDEX.md und README-Zähler nachgezogen. Alle Validatoren grün (Struktur, Marketplace-Import, Frontmatter, Release-Readiness, Skill-Activation).
+
+---
+
 # v423.0.0 — Neue Testakte Geschäftsführerhaftung nach § 15b InsO
 
 - Neue Testakte `geschaeftsfuehrerhaftung-15b-inso-zahlungen-nach-insolvenzreife-hannover`: Systemgastronomie-GmbH (Hannover, elf Filialen, 96 Beschäftigte), Zahlungsunfähigkeit laut Liquiditätsstatus seit September 2025, schriftliche Warnung der Steuerberaterin, Eigenantrag erst am 20. Januar 2026 mit bewusst zu später Datierung der Zahlungsunfähigkeit. Zwischen Insolvenzreife und Antrag flossen 1.238.400 EUR; die Verwalterin fordert 1.080.100 EUR nach § 15b Abs. 4 Satz 1 InsO.
