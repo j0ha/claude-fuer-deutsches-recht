@@ -1,0 +1,38 @@
+{
+  "name": "kirchenrecht-erzbistum-hamburg",
+  "version": "424.0.0",
+  "description": "Kirchliches Recht des Erzbistums Hamburg für Pfarreien und Gremien: Kirchenvorstand, Fachausschüsse, Wahlen, Genehmigungscheck nach § 50 KVVG, Bauausschuss mit Vertragsmustern, Vermögens- und Immobilienreform (VIR). Alle Rechtsgrundlagen liegen als Volltexte bei; keine Internet-Recherche nötig.",
+  "keywords": [
+    "kirchenrecht",
+    "erzbistum-hamburg",
+    "kirchengemeinde",
+    "pfarrei",
+    "kirchenvorstand",
+    "fachausschuss",
+    "bauausschuss",
+    "kvvg",
+    "genehmigungsvorbehalt",
+    "kirchenaufsicht",
+    "generalvikariat",
+    "vir",
+    "immobilienkonzept",
+    "primaerimmobilie",
+    "sekundaerimmobilie",
+    "kirchenvorstandswahl",
+    "gemeindeteam",
+    "pfarrpastoralrat",
+    "dienstsiegel",
+    "treugut",
+    "kollekte",
+    "architektenvertrag",
+    "bauvertrag",
+    "abnahmeprotokoll",
+    "mavo",
+    "kdg"
+  ],
+  "license": "Apache-2.0 OR MIT",
+  "author": {
+    "name": "Klotzkette",
+    "email": "39582916+Klotzkette@users.noreply.github.com"
+  }
+}
