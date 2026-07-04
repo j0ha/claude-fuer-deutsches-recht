@@ -1,0 +1,29 @@
+{
+  "name": "bauordnungsrecht-laender",
+  "version": "418.0.0",
+  "description": "Öffentliches Bauordnungsrecht der Länder. Erste Iteration: Hamburgische Bauordnung (HBauO) — Bauprozess und Verfahrensarten, Brandschutz, Werbeanlagen. Landesrecht getrennt vom bundesrechtlichen Bauplanungsrecht; Paragrafen live an landesrecht-hamburg.de prüfen. Weitere Länder folgen.",
+  "keywords": [
+    "bauordnungsrecht",
+    "oeffentliches-baurecht",
+    "landesrecht",
+    "hamburg",
+    "hbauo",
+    "baugenehmigung",
+    "verfahrensfreiheit",
+    "genehmigungsfreistellung",
+    "vereinfachtes-verfahren",
+    "bauvorbescheid",
+    "brandschutz",
+    "werbeanlagen",
+    "abstandsflaechen",
+    "bauaufsicht",
+    "baupruefdienst",
+    "bezirksamt",
+    "bsw"
+  ],
+  "license": "Apache-2.0 OR MIT",
+  "author": {
+    "name": "Klotzkette",
+    "email": "39582916+Klotzkette@users.noreply.github.com"
+  }
+}

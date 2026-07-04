@@ -148,6 +148,16 @@
       }
     },
     {
+      "name": "bauordnungsrecht-laender",
+      "source": "./bauordnungsrecht-laender",
+      "description": "Öffentliches Bauordnungsrecht der Länder. Erste Iteration: Hamburgische Bauordnung (HBauO) — Bauprozess und Verfahrensarten, Brandschutz, Werbeanlagen. Landesrecht getrennt vom bundesrechtlichen Bauplanungsrecht; Paragrafen live an landesrecht-hamburg.de prüfen. Weitere Länder folgen.",
+      "version": "418.0.0",
+      "author": {
+        "name": "Klotzkette",
+        "email": "39582916+Klotzkette@users.noreply.github.com"
+      }
+    },
+    {
       "name": "bautraegervertrag-pruefer",
       "source": "./bautraegervertrag-pruefer",
       "description": "Bauträgervertrag-Prüfer aus Verbrauchersicht: MaBV, §§ 650u/650v BGB, § 650m Abs. 2 BGB, AGB, Baubeschreibung, Abnahme, Schlussrate, WEG, Vormerkung, Lastenfreistellung und Drei-Dokumente-Ausgabe.",
