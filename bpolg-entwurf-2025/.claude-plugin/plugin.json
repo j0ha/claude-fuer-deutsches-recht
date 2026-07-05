@@ -1,0 +1,29 @@
+{
+  "name": "bpolg-entwurf-2025",
+  "version": "424.0.0",
+  "description": "Regierungsentwurf eines Gesetzes zur Modernisierung des Bundespolizeigesetzes (BT-Drucksache 21/3051): Prüfraster und Normanalyse zur Datenübermittlung §§ 53 bis 57 BPolG-E sowie §§ 43 ff. Stellungnahmen für Anhörungen, Kurzgutachten und Lehrfälle. Der Entwurf liegt als Volltext bei.",
+  "keywords": [
+    "bundespolizeigesetz",
+    "bpolg",
+    "gesetzentwurf",
+    "bundespolizei",
+    "datenuebermittlung",
+    "paragraf-53",
+    "zweckbindung",
+    "hypothetische-datenneuerhebung",
+    "ji-richtlinie",
+    "stellungnahme",
+    "anhoerung",
+    "gesetzgebungsverfahren",
+    "kurzgutachten",
+    "lehrfall",
+    "polizeirecht",
+    "sicherheitsrecht",
+    "datenschutz"
+  ],
+  "license": "Apache-2.0 OR MIT",
+  "author": {
+    "name": "Klotzkette",
+    "email": "39582916+Klotzkette@users.noreply.github.com"
+  }
+}
